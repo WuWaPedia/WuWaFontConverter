@@ -5,7 +5,7 @@
 - 程序形式：HTML文件，无需联网；
 - 使用方法：使用任一电脑浏览器打开；
 - 下载地址：[Release](https://github.com/Fisher4124/WuWaFontConverter/releases/)或[百度网盘](https://pan.baidu.com/s/1ebAcAaJy2TqK6juc4EPoBw)；
-- 在线项目：
+- 在线版本：
     1. 《[鸣潮百科](https://wuwa.huijiwiki.com/)》：[简易文字系统](https://wuwa.huijiwiki.com/p/830)与[进阶系统](https://wuwa.huijiwiki.com/p/13817)；
     2. GitHub Pages：[WuWaPedia.GitHub.io/WuWaFontConverter](https://wuwapedia.github.io/WuWaFontConverter/)。
 - 姊妹项目：[鸣潮文字OCR](https://github.com/WuWaPedia/WuWa-Font-OCR-skill4AI)（AI_skill）

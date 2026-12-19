@@ -8,7 +8,7 @@
 - 在线版本：
     1. 《[鸣潮百科](https://wuwa.huijiwiki.com/)》：[简易文字系统](https://wuwa.huijiwiki.com/p/830)与[进阶系统](https://wuwa.huijiwiki.com/p/13817)；
     2. GitHub Pages：[WuWaPedia.GitHub.io/WuWaFontConverter](https://wuwapedia.github.io/WuWaFontConverter/)。
-- 姊妹项目：[鸣潮文字OCR](https://github.com/WuWaPedia/WuWa-Font-OCR-skill4AI)（AI_skill）
+- 姊妹项目：[鸣潮文字OCR](https://github.com/WuWaPedia/WuWaFontOCR-skill)（AI_skill）
 
 ## 基本功能
 
@@ -49,8 +49,10 @@
 
 ![全部字体预览](build/P01.png)
 <hr>
-<strong>欢迎关注<a href="https://wuwa.huijiwiki.com/wiki/首页">《鸣潮百科》灰机wiki</strong></a>
-    <a href="https://wuwa.huijiwiki.com/wiki/首页">
-    <img src="build/Wuwapedia.png" alt="鸣潮百科">
+<p align="center">
+  <strong>欢迎关注<a href="https://wuwa.huijiwiki.com/wiki/首页">《鸣潮百科》灰机wiki</a></strong><br>
+  <a href="https://wuwa.huijiwiki.com/wiki/首页">
+    <img src="https://raw.githubusercontent.com/WuWaPedia/WuWaFontConverter/main/build/Wuwapedia.png" alt="鸣潮百科">
   </a>
-  <p><strong>玩家共建的百科全书 · 索拉里斯的<a href="https://wuwa.huijiwiki.com/wiki/分类:杂谈" title="分类:杂谈">杂学</a>中心</strong></p>
+</p>
+<p align="center"><strong>玩家共建的百科全书 · 索拉里斯的<a href="https://wuwa.huijiwiki.com/wiki/分类:杂谈" title="分类:杂谈">杂学</a>中心</strong></p>

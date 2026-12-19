@@ -96,22 +96,5 @@
 		],
 		"extra": "abcdefghijklmnopqrstuvwxyz\"\\,-.:",
 		"table": { "noLower": true }
-	},
-	{
-		"id": "font-RRibbon",
-		"name": "黎那汐塔丝带体",
-		"file": "RinascitaRibbon黎那汐塔丝带体.ttf",
-		"hue": "#2f6b66",
-		"charset": "大小写字母、数字",
-		"rows": [
-			["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P"],
-			["A", "S", "D", "F", "G", "H", "J", "K", "L"],
-			["Z", "X", "C", "V", "B", "N", "M"],
-			["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
-			["a", "s", "d", "f", "g", "h", "j", "k", "l"],
-			["z", "x", "c", "v", "b", "n", "m"]
-		],
-		"extra": "0123456789",
-		"table": { "noDigit": true }
 	}
 ]

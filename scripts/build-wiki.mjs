@@ -225,7 +225,6 @@ const WIKI_FONT_CSS = `
 @font-face{font-family:'WuWa Septimont Digital';src:url('https://huiji-public.huijistatic.com/club/uploads/9/99/WuWa_Septimont_Digital.ttf');}
 @font-face{font-family:'WuWaSolarisUniversal-Regular';src:url('https://huiji-public.huijistatic.com/club/uploads/9/9d/WuWaSolarisUniversal-260927.ttf');}
 @font-face{font-family:'WuWaDigitalTube-Regular';src:url('https://huiji-public.huijistatic.com/club/uploads/4/48/WuWaDigitalTube-Regular.ttf');}
-@font-face{font-family:'WuWaRinascitaRibbon-Regular';src:url('https://huiji-public.huijistatic.com/club/uploads/0/08/WuWaRinascitaRibbon-Regular.ttf');}
 @font-face{font-family:'WWOldFont-Regular';src:url('https://huiji-public.huijistatic.com/club/uploads/b/ba/WWOldFont-Regular.ttf');}
 @font-face{font-family:'WuWa Federation Regular';src:url('https://huiji-public.huijistatic.com/club/uploads/1/15/WuWa_Federation_Regular-261112.ttf');}
 .font-LahaiRoi{font-family:'WuWa Lahai-Roi Regular' !important;}
@@ -233,7 +232,6 @@ const WIKI_FONT_CSS = `
 .font-Septimont{font-family:'WuWa Septimont Digital' !important;}
 .font-Solaris{font-family:'WuWaSolarisUniversal-Regular' !important;}
 .font-DigitalTube{font-family:'WuWaDigitalTube-Regular' !important;}
-.font-RRibbon{font-family:'WuWaRinascitaRibbon-Regular' !important;}
 .font-OldFont{font-family:'WWOldFont-Regular' !important;}
 .font-Federation{font-family:'WuWa Federation Regular' !important;}
 `

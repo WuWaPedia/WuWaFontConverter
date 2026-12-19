@@ -18,7 +18,6 @@ export const FONT_README = [
 	'联邦文字：WuWa Federation',
 	'鸣潮数码管：WuWa Digital Tube',
 	'鸣潮旧体：WW Old Font',
-	'黎那汐塔丝带体：WuWa Rinascita Ribbon',
 	'',
 	'【卸载】',
 	'双击「一键卸载.bat」即可卸载全部字体。',

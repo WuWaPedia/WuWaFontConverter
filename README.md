@@ -4,7 +4,7 @@
 
 - 程序形式：HTML文件，无需联网；
 - 使用方法：使用任一电脑浏览器打开；
-- 下载地址：[Release](https://github.com/Fisher4124/WuWaFontConverter/releases/)或[百度网盘](https://pan.baidu.com/s/1ebAcAaJy2TqK6juc4EPoBw)；
+- 下载地址：[Release](https://github.com/Fisher4124/WuWaFontConverter/releases/)；
 - 在线版本：
     1. 《[鸣潮百科](https://wuwa.huijiwiki.com/)》：[简易文字系统](https://wuwa.huijiwiki.com/p/830)与[进阶系统](https://wuwa.huijiwiki.com/p/13817)；
     2. GitHub Pages：[WuWaPedia.GitHub.io/WuWaFontConverter](https://wuwapedia.github.io/WuWaFontConverter/)。
@@ -45,7 +45,6 @@
 | 联邦文字       | 新联邦及旧联邦所使用的文字                                                                                                                                        | [鸟居枫](https://space.bilibili.com/10599)       |
 | 鸣潮数码管     | 只有0~9十个数字，用于装饰以及前瞻直播倒计时                                                                                                                       | [言语关系](https://space.bilibili.com/379335206) |
 | 鸣潮旧体       | 公测后只用于拼写WutheringWaves作为装饰                                                                                                                            | [言语关系](https://space.bilibili.com/379335206) |
-| 黎那汐塔丝带体 | 大小写字母存在差异，用于[游戏外美化](https://wuwa.huijiwiki.com/wiki/%E5%88%86%E7%B1%BB:%E9%BB%8E%E9%82%A3%E6%B1%90%E5%A1%94%E9%A6%96%E6%9B%9D%E6%B5%B7%E6%8A%A5) | [言语关系](https://space.bilibili.com/379335206) |
 
 ![全部字体预览](build/P01.png)
 <hr>
@@ -56,3 +55,4 @@
   </a>
 </p>
 <p align="center"><strong>玩家共建的百科全书 · 索拉里斯的<a href="https://wuwa.huijiwiki.com/wiki/分类:杂谈" title="分类:杂谈">杂学</a>中心</strong></p>
+

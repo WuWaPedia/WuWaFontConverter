@@ -8,7 +8,9 @@
 - 在线版本：
     1. 《[鸣潮百科](https://wuwa.huijiwiki.com/)》：[简易文字系统](https://wuwa.huijiwiki.com/p/830)与[进阶系统](https://wuwa.huijiwiki.com/p/13817)；
     2. GitHub Pages：[WuWaPedia.GitHub.io/WuWaFontConverter](https://wuwapedia.github.io/WuWaFontConverter/)。
-- 姊妹项目：[鸣潮文字OCR](https://github.com/WuWaPedia/WuWaFontOCR-skill)（AI_skill）
+- 姊妹项目：
+    1. [鸣潮文字OCR 网页版](https://github.com/WuWaPedia/WuWaFontOCR)（在线识别：[WuWaPedia.GitHub.io/WuWaFontOCR](https://wuwapedia.github.io/WuWaFontOCR/)）；
+    2. [鸣潮文字OCR-skill](https://github.com/WuWaPedia/WuWaFontOCR-skill)（AI_skill）。
 
 ## 基本功能
 
